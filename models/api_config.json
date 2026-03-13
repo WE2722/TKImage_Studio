@@ -1,0 +1,7 @@
+{
+    "provider": "openai",
+    "api_url": "https://api.openai.com/v1/chat/completions",
+    "model": "gpt-4o",
+    "max_tokens": 1024,
+    "api_key": ""
+}

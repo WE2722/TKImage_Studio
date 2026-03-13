@@ -1,0 +1,20 @@
+{
+  "theme": "dark",
+  "last_directory": "",
+  "recent_files": [],
+  "window_size": "1400x900",
+  "window_position": "",
+  "layout_mode": "single",
+  "default_export_folder": "",
+  "zoom_step": 1.2,
+  "autosave_enabled": true,
+  "restore_session": true,
+  "hf_token": "",
+  "mlflow_uri": "",
+  "dvc_enabled": false,
+  "sam_model_path": "models/sam/sam2_t.pt",
+  "gdino_model_path": "models/gdino/gdino.pth",
+  "clip_model_name": "ViT-B/32",
+  "last_pipeline_id": "",
+  "default_export_dir": "data/exports/"
+}

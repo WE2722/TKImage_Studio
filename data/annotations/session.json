@@ -1,0 +1,175 @@
+{
+  "test.jpg": {
+    "description": "hi",
+    "note": "",
+    "tags": [],
+    "zone_coords": null,
+    "status": "accepted",
+    "source": "sam",
+    "confidence": 0.9,
+    "reviewed_at": "2026-03-09T16:00:03+00:00",
+    "history": []
+  },
+  "cat.jpg": {
+    "description": "cat",
+    "note": "",
+    "tags": [],
+    "zone_coords": [
+      10,
+      10,
+      60,
+      60
+    ],
+    "status": "pending",
+    "source": "manual",
+    "confidence": null,
+    "reviewed_at": null,
+    "history": [
+      {
+        "description": "test",
+        "note": "",
+        "tags": [],
+        "zone_coords": [
+          10,
+          10,
+          50,
+          50
+        ],
+        "status": "pending",
+        "source": "manual",
+        "confidence": null,
+        "reviewed_at": null,
+        "archived_at": "2026-03-13T10:25:12+00:00"
+      },
+      {
+        "description": "test",
+        "note": "",
+        "tags": [],
+        "zone_coords": [
+          10,
+          10,
+          50,
+          50
+        ],
+        "status": "pending",
+        "source": "manual",
+        "confidence": null,
+        "reviewed_at": null,
+        "archived_at": "2026-03-13T10:37:18+00:00"
+      },
+      {
+        "description": "cat",
+        "note": "",
+        "tags": [],
+        "zone_coords": [
+          10,
+          10,
+          60,
+          60
+        ],
+        "status": "pending",
+        "source": "manual",
+        "confidence": null,
+        "reviewed_at": null,
+        "archived_at": "2026-03-13T10:38:04+00:00"
+      },
+      {
+        "description": "cat",
+        "note": "",
+        "tags": [],
+        "zone_coords": [
+          10,
+          10,
+          60,
+          60
+        ],
+        "status": "pending",
+        "source": "manual",
+        "confidence": null,
+        "reviewed_at": null,
+        "archived_at": "2026-03-13T10:38:55+00:00"
+      },
+      {
+        "description": "cat",
+        "note": "",
+        "tags": [],
+        "zone_coords": [
+          10,
+          10,
+          60,
+          60
+        ],
+        "status": "pending",
+        "source": "manual",
+        "confidence": null,
+        "reviewed_at": null,
+        "archived_at": "2026-03-13T10:39:27+00:00"
+      }
+    ]
+  },
+  "dog.jpg": {
+    "description": "dog",
+    "note": "",
+    "tags": [],
+    "zone_coords": [
+      5,
+      5,
+      80,
+      90
+    ],
+    "status": "pending",
+    "source": "manual",
+    "confidence": null,
+    "reviewed_at": null,
+    "history": [
+      {
+        "description": "dog",
+        "note": "",
+        "tags": [],
+        "zone_coords": [
+          5,
+          5,
+          80,
+          90
+        ],
+        "status": "pending",
+        "source": "manual",
+        "confidence": null,
+        "reviewed_at": null,
+        "archived_at": "2026-03-13T10:38:04+00:00"
+      },
+      {
+        "description": "dog",
+        "note": "",
+        "tags": [],
+        "zone_coords": [
+          5,
+          5,
+          80,
+          90
+        ],
+        "status": "pending",
+        "source": "manual",
+        "confidence": null,
+        "reviewed_at": null,
+        "archived_at": "2026-03-13T10:38:55+00:00"
+      },
+      {
+        "description": "dog",
+        "note": "",
+        "tags": [],
+        "zone_coords": [
+          5,
+          5,
+          80,
+          90
+        ],
+        "status": "pending",
+        "source": "manual",
+        "confidence": null,
+        "reviewed_at": null,
+        "archived_at": "2026-03-13T10:39:27+00:00"
+      }
+    ]
+  }
+}
